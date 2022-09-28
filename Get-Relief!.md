@@ -24,10 +24,10 @@ This plugin wraps up the efficiency and behaviors of RCSM into an all in one pac
 * Example Decal and Megascans materials to learn from.
 
 
-# Documentation:
+## Documentation:
 https://github.com/Ryan-DowlingSoka/ReliefMapping/wiki/Get-Relief!-Wiki
 
-# Licensing:
+## Licensing:
 This software is available for purchase through the Epic Games Store Marketplace.
 
 For alternative licensing, contact me directly ryan[at]dowlingsoka.com
