@@ -10,7 +10,7 @@ RCSM (described by Nvidia GPU Gems 3 : Chapter 18) provides a method for creatin
 
 This plugin wraps up the efficiency and behaviors of RCSM into an all in one package for generating these helper textures, but with a focus on production ready workflows.
 
-### Features:
+## Features:
 * Right-Click Menu on texture assets to generate RCSM or Height maps.
 * Modify height-maps at interactive framerates with novel cross-section preview.
 * Progress Bars, Auto-save, channel previews and more UX features.
