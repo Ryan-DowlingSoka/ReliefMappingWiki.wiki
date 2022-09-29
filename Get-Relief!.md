@@ -26,9 +26,9 @@ This plugin wraps up the efficiency and behaviors of RCSM into an all in one pac
 
 ## Documentation:
 * [Get Relief! Quick Start](https://github.com/Ryan-DowlingSoka/ReliefMappingWiki/wiki/Quick-Start)
-  * [Interface Overview](https://github.com/Ryan-DowlingSoka/ReliefMappingWiki/wiki/Quick-Start/Interface-Overview)
-  * [First Time Setup](https://github.com/Ryan-DowlingSoka/ReliefMappingWiki/wiki/Quick-Start/First-Time-Setup)
-  * [Material Functions](https://github.com/Ryan-DowlingSoka/ReliefMappingWiki/wiki/Quick-Start/Material-Functions)
+  * [Interface Overview](https://github.com/Ryan-DowlingSoka/ReliefMappingWiki/wiki/Quick-Start#Interface-Overview)
+  * [First Time Setup](https://github.com/Ryan-DowlingSoka/ReliefMappingWiki/wiki/Quick-Start#First-Time-Setup)
+  * [Material Functions](https://github.com/Ryan-DowlingSoka/ReliefMappingWiki/wiki/Quick-Start#Material-Functions)
 
 [Example Project](https://drive.google.com/file/d/1vmlqIYYTsBLJpiSC-hnqWu1JvDEL0ewn/view?usp=sharing)
 
