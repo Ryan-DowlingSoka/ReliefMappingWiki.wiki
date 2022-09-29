@@ -37,4 +37,4 @@ This plugin wraps up the efficiency and behaviors of RCSM into an all in one pac
 ## Licensing:
 This software is available for purchase through the Epic Games Store Marketplace.
 
-For alternative licensing, contact me directly ryan[at]dowlingsoka.com
+For alternative licensing, contact me directly support[at]dowlingsoka.com
