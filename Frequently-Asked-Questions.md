@@ -13,5 +13,25 @@ Note: This tool assumes a white (value of 1) pixel is the surface of the texture
 ### I've tried using the material functions to make decals with parallax, but I get incorrect results whenever the decal is rotated, what do I do?
 Make sure you are using the MF_ReliefMapping_Decal_POM or _RCSM material functions and not the MF_ReliefMapping_POM / _RCSM functions. Decals require the camera vector be modified based on the decal rotation to work appropriately.
 
+### Can I use this plugin with Runtime Virtual Textures?
+No. Well, kinda.
+
+My recommendation is to use RCSMs for one tiling layer of detail in your landscape, output the landscape attributes (without RCSM) into the RVT output, and then when close blend to the full cost material based on a distance mask.
+
+#### But I don't want to do that... Why?
+
+Runtime Virtual Textures occasionally take 'snapshots' from an orthographic top-down perspective of different texture tiles of an area. These aren't updated every frame, and in most cases are used to dramatically reduce the cost of the landscape by presenting these snapshots instead of the full material.
+
+Running RCSMs or POM into the Runtime Virtual Texture Output is meaningless, and just a waste of performance, so don't do that.
+
+It is **theoretically** possible to sample the runtime virtual texture's resultant height (assuming you output texture height and not world height) to sample the runtime virtual texture multiple times in the POM loop to get some depth back to the results. But this has a lot of potential problems and setbacks, and won't be cheap.
+
+RCSMs are completely non-viable in this scenario.
+
+Even trying to output an absurdly large 32k Virtual Texture Streaming texture or something for a small landscape and generate an RCSM off of that is non-viable as well since generating an RCSM nearly big enough to hold up would take too long (and likely crash your GPU) so only POM is available even for the experiments.
+
+### Can I use this plugin with Virtual Texture Streaming?
+Yes! You may need to convert/update the example materials if you are using those, but everything is compatible with Virtual Texture Streaming.
+
 ### Things aren't working! What do I do?
 You can contact support[at]dowlingsoka.com with specific issues to get support for issues not covered in this document.
