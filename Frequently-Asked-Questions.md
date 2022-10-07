@@ -2,13 +2,19 @@
 This plugin is available on the Unreal Engine Marketplace.
 [https://www.unrealengine.com/marketplace/en-US/product/get-relief-rcsm-generator](https://www.unrealengine.com/marketplace/en-US/product/get-relief-rcsm-generator)
 
+***
+
 ### Is this code plugin per user?
 This plugin requires one active member of a project to have a valid purchased license through the Unreal Engine Marketplace. Additional licensing options are available by contacting the developer directly at support[at]dowlingsoka.com
+
+***
 
 ### Does this tool work with my texture provider? (ie. Megascans/Textures.com/AmbientCG/SubstanceSource)
 Yes! All that is required is a valid heightmap and other textures to deform. You will be responsible for incorporating the material functions into your own base materials regardless of which texture tool you use.
 
 Note: This tool assumes a white (value of 1) pixel is the surface of the texture and a black (value of 0) texture is the deepest point of the relief. Therefor you may need to do additional adjustments to the height/displacement maps to get good results from your heightmaps. Basic adjustments (white point, black point, ceiling, floor, and bias can be done directly in the tool. Currently the tool does not support inverting the heightmap.
+
+***
 
 ### I've tried using the material functions to make decals with parallax, but I get incorrect results whenever the decal is rotated, what do I do?
 Make sure you are using the MF_ReliefMapping_Decal_POM or _RCSM material functions and not the MF_ReliefMapping_POM / _RCSM functions. Decals require the camera vector be modified based on the decal rotation to work appropriately.
@@ -17,6 +23,8 @@ Make sure you are using the MF_ReliefMapping_Decal_POM or _RCSM material functio
 No. Well, kinda.
 
 My recommendation is to use RCSMs for one tiling layer of detail in your landscape, output the landscape attributes (without RCSM) into the RVT output, and then when close blend to the full cost material based on a distance mask.
+
+***
 
 #### But I don't want to do that... Why?
 
@@ -30,8 +38,12 @@ RCSMs are completely non-viable in this scenario.
 
 Even trying to output an absurdly large 32k Virtual Texture Streaming texture or something for a small landscape and generate an RCSM off of that is non-viable as well since generating an RCSM nearly big enough to hold up would take too long (and likely crash your GPU) so only POM is available even for the experiments.
 
+***
+
 ### Can I use this plugin with Virtual Texture Streaming?
 Yes! You may need to convert/update the example materials if you are using those, but everything is compatible with Virtual Texture Streaming.
+
+***
 
 ### Things aren't working! What do I do?
 You can contact support[at]dowlingsoka.com with specific issues to get support for issues not covered in this document.
