@@ -26,7 +26,7 @@ No. Well, kinda.
 
 My recommendation is to use RCSMs for one tiling layer of detail in your landscape, output the landscape attributes (without RCSM) into the RVT output, and then when close blend to the full cost material based on a distance mask.
 
-#### But I don't want to do that... Why?
+#### But I don't want to do that... Is there any other way?
 
 Runtime Virtual Textures occasionally take 'snapshots' from an orthographic top-down perspective of different texture tiles of an area. These aren't updated every frame, and in most cases are used to dramatically reduce the cost of the landscape by presenting these snapshots instead of the full material.
 
