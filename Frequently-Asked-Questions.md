@@ -32,7 +32,7 @@ Runtime Virtual Textures occasionally take 'snapshots' from an orthographic top-
 
 Running RCSMs or POM into the Runtime Virtual Texture Output is meaningless, and just a waste of performance, so don't do that.
 
-It is **theoretically** possible to sample the runtime virtual texture's resultant height (assuming you output texture height and not world height) to sample the runtime virtual texture multiple times in the POM loop to get some depth back to the results. But this has a lot of potential problems and setbacks, and won't be cheap.
+It is **theoretically** possible to sample the runtime virtual texture's resultant height (assuming you output texture height and not world height) to sample the runtime virtual texture multiple times in the POM loop to get some depth back to the results. But this has a lot of potential problems and setbacks, and won't be cheap, and you'll have to implement the custom node logic yourself.
 
 RCSMs are completely non-viable in this scenario.
 
