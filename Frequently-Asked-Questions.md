@@ -19,12 +19,12 @@ Note: This tool assumes a white (value of 1) pixel is the surface of the texture
 ### I've tried using the material functions to make decals with parallax, but I get incorrect results whenever the decal is rotated, what do I do?
 Make sure you are using the MF_ReliefMapping_Decal_POM or _RCSM material functions and not the MF_ReliefMapping_POM / _RCSM functions. Decals require the camera vector be modified based on the decal rotation to work appropriately.
 
+***
+
 ### Can I use this plugin with Runtime Virtual Textures?
 No. Well, kinda.
 
 My recommendation is to use RCSMs for one tiling layer of detail in your landscape, output the landscape attributes (without RCSM) into the RVT output, and then when close blend to the full cost material based on a distance mask.
-
-***
 
 #### But I don't want to do that... Why?
 
