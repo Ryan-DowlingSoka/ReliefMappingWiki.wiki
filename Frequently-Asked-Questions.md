@@ -45,5 +45,16 @@ Yes! You may need to convert/update the example materials if you are using those
 
 ***
 
+### At higher resolutions my editor is crashing, how do I fix this?
+You likely have a less powerful GPU, but even the latest and greatest can struggle with the larger texture sizes. The system attempts to throttle how many pixels are processed, but this hasn't been thoroughly tested on weaker hardware.
+
+Under the advanced tab there is an **Iteration Bucket Size** parameter, this can be used to limit how many pixels are visited each frame. Hopefully lowering this number will prevent your GPU hang.
+
+![image](https://user-images.githubusercontent.com/3629598/194797164-91da6876-daa8-4732-8e48-59890a1afe1e.png)
+
+I recommend doing a binary search by halving the value until it stops crashing and incrementally increasing the bucket size to get the highest number that doesn't crash.
+
+***
+
 ### Things aren't working! What do I do?
 You can contact support[at]dowlingsoka.com with specific issues to get support for issues not covered in this document.
