@@ -50,7 +50,7 @@ You likely have a less powerful GPU, but even the latest and greatest can strugg
 
 Under the advanced tab there is an **Iteration Bucket Size** parameter, this can be used to limit how many pixels are visited each frame. Hopefully lowering this number will prevent your GPU hang.
 
-![image](https://user-images.githubusercontent.com/3629598/194797230-32012351-4dc5-458d-bda1-594e15671181.png)
+![image](https://user-images.githubusercontent.com/3629598/194797293-b45d3241-58b2-480d-87ae-484ffcf2a06a.png)
 
 I recommend doing a binary search by halving the value until it stops crashing and incrementally increasing the bucket size to get the highest number that doesn't crash.
 
