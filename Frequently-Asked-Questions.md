@@ -56,5 +56,21 @@ I recommend doing a binary search by halving the value until it stops crashing a
 
 ***
 
+### Does this plugin support shadows?
+
+Light all relief mapping systems, without substantial changes and extensive cost cascaded, raytraced, or virtual shadows are not supported. Cone-step shadows *can* be implemented directly in the shader, but due to their many limitations I have not implemented them in my material functions. This is mostly because they are limited to a fixed number of lights, have no way to prevent over/double shadowing and are generally flawed.
+
+*Contact Shadows* are supported from all light types since the depth buffer can be modified. Contact shadows have their own limitations but are fully functional in the engine and are my recommended method for handling shadows with this system.
+
+Remember to turn off **Dynamic** and **Raytraced** shadows when using the pixel depth offset feature. Also remember to turn off **Affects Distance Field Lighting**
+
+***
+
+### My meshes are turning black.
+
+You likely are using the *Pixel Depth Offset* output and dynamic shadowing. This is causing the mesh to intersect its own shadowing. Turn off any non-contact shadows on meshes using the pixel depth offset output in their materials.
+
+***
+
 ### Things aren't working! What do I do?
 You can contact support[at]dowlingsoka.com with specific issues to get support for issues not covered in this document.
