@@ -72,5 +72,12 @@ You likely are using the *Pixel Depth Offset* output and dynamic shadowing. This
 
 ***
 
+### What about UE4.XX support?
+
+I have no intention of back-porting to earlier unreal versions. This is because backwards porting content assets is time-consuming and functionally requires fully rebuilding those assets. It also increases the burden on me to add new features, since those new features need to work in both versions. You are free to try to do the backport by yourself if you are interested, but it won't be trivial so I don't recommend it.
+
+
+***
+
 ### Things aren't working! What do I do?
 You can contact support[at]dowlingsoka.com with specific issues to get support for issues not covered in this document.
