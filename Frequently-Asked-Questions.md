@@ -21,6 +21,16 @@ Make sure you are using the MF_ReliefMapping_Decal_POM or _RCSM material functio
 
 ***
 
+### Can I use vertex painting (or texture masks) to blend different materials with this in and out?
+
+Kinda, but not perfectly. Height Blending two relief mapped textures together is possible but expensive, you end up raymarching both relief textures instead of just one. RCSM still benefits for this over other techniques like POM because you can use the space-leaping algorithm still relatively effectively. This works great for uniform heights, but less so with varying heights. It is still possible but performance will suffer.
+
+As such, I have not implemented the dual raymarched loop necessary to do so effectively.
+
+Naïve blending of one or more RCSM material and another will result in one of the layers 'floating' and can cause undesirable artifacts up close. How important this is up to you. If you wish to lessen these artifacts you can 'blend' away the RCSM effect using the vertex color before starting your height-blend. This will flatten the parallax effect as you approach a blend region but will minimize artifacts.
+
+***
+
 ### Can I use this plugin with Runtime Virtual Textures?
 No. Well, kinda.
 
@@ -58,7 +68,7 @@ I recommend doing a binary search by halving the value until it stops crashing a
 
 ### Does this plugin support shadows?
 
-Light all relief mapping systems, without substantial changes and extensive cost cascaded, raytraced, or virtual shadows are not supported. Cone-step shadows *can* be implemented directly in the shader, but due to their many limitations I have not implemented them in my material functions. This is mostly because they are limited to a fixed number of lights, have no way to prevent over/double shadowing and are generally flawed.
+Like all relief mapping systems, (without substantial changes and extensive cost) cascaded, raytraced, or virtual shadows are not supported. Cone-step shadows *can* be implemented directly in the shader, but due to their many limitations I have not implemented them in my material functions. This is mostly because they are limited to a fixed number of lights, have no way to prevent over/double shadowing, and are generally flawed.
 
 *Contact Shadows* are supported from all light types since the depth buffer can be modified. Contact shadows have their own limitations but are fully functional in the engine and are my recommended method for handling shadows with this system.
 
