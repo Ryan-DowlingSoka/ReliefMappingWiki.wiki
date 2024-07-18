@@ -51,7 +51,14 @@ Even trying to output an absurdly large 32k Virtual Texture Streaming texture or
 ***
 
 ### Can I use this plugin with Virtual Texture Streaming?
-Yes! You may need to convert/update the example materials if you are using those, but everything is compatible with Virtual Texture Streaming.
+Yes! You may need to convert/update the example materials if you are using those, but everything is compatible with Virtual Texture Streaming. (The RCSM texture can not use virtual texture streaming, but the other textures can.)
+
+***
+
+### My textures use virtual texture streaming, but are all blurry, and there are lots of warnings in the material.
+The material you use must use the correct type (and its default textures must be correct). This means mixing and matching with Virtual Texture streaming is difficult. You can circumvent some issues by using explicit derivatives, but generally it is best to have a Virtual Texture and non-Virtual Texture version of each base material. 
+
+You can convert the existing Megascans Example Material to support Virtual Texture Streaming by converting the textures in `/ReliefMapping/MaterialLibrary/DefaultTexture` to virtual textures, but you must also replace the default RCSM texture with a non-VT black version.
 
 ***
 
