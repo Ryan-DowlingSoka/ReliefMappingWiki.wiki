@@ -42,6 +42,6 @@ This plugin wraps up the efficiency and behaviors of RCSM into an all in one pac
 [Example Project](https://drive.google.com/file/d/1vmlqIYYTsBLJpiSC-hnqWu1JvDEL0ewn/view?usp=sharing)
 
 ## Licensing:
-This software is available for purchase through the Epic Games Store Marketplace.
+This software is available for free through the Epic Games Store Marketplace using CC-BY.
 
-For alternative licensing, contact me directly support[at]dowlingsoka.com
+Alternatively it is available now for free using the MIT license on GitHub.
