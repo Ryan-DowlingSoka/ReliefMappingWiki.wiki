@@ -6,6 +6,11 @@ Get Relief! Is a new Relaxed Cone Step Map (RCSM) and Height Map Generator for U
 
 [https://www.unrealengine.com/marketplace/en-US/product/get-relief-rcsm-generator](https://www.unrealengine.com/marketplace/en-US/product/get-relief-rcsm-generator)
 
+or
+
+https://github.com/Ryan-DowlingSoka/ReliefMapping
+
+
 **Convert any flat texture to one with depth, all you need is a heightmap, the tool will take care of the rest.**
 
 This plugin aims to simplify and demystify different Relief Mapping techniques for materials. The engine supports Parallax Occlusion Mapping (POM) but to get good quality results might require a cost-prohibitive number of samples. 
